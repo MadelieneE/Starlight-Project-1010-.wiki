@@ -1,4 +1,4 @@
-Welcome to the Starlight-Project-1010- wiki!
+
 
 Greetings, fellow travellers, and welcome to "Starlight-Project-1010," a cosmic odyssey where enigmas abound and adventures await. 
 
